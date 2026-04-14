@@ -7,3 +7,5 @@ class Dog(Animal):
 
 d = Dog()
 d.speak()
+d.speak()
+d.speak()

@@ -11,3 +11,4 @@ def rev(num):
     return reverse* sign
 nums = [-1322, 57846744, 3473782, 747925736]
 print(rev(nums[0]))
+print("always be careful when reversing a number, if the reversed number exceeds the range of 32-bit signed integer, return 0")
